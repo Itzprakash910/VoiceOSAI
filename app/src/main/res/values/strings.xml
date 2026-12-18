@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VOICE OS AI</string>
+    <string name="accessibility_service_description">Optional voice navigation assistance. User-controlled and disabled until explicitly enabled in Android settings.</string>
+</resources>
